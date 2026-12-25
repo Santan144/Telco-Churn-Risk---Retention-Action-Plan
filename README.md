@@ -1,6 +1,6 @@
 # Telco Churn Risk & Retention Action Plan (Part 2)
 
-**[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/okolo.jeremiah/viz/Book1_17982128855060/Dashboard1)**
+**[View Interactive Dashboard on Tableau Public](https://public.tableau.com/views/Telco_Churn_Risk_Action_Plan/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ![Telco Churn Risk Dashboard](assets/dashboard_preview.png)
 
@@ -40,7 +40,7 @@ An end-to-end customer churn scoring and retention workflow built with **SQL**, 
 
 ## Project Deliverables
 - **SQL (`sql/`):** Risk scoring queries and tiering logic.
-- **Tableau Public Dashboard:** Live scoreboard and driver breakdown (`Book1_17982128855060`).
+- **Tableau Public Dashboard:** Live scoreboard and driver breakdown (`Telco_Churn_Risk_Action_Plan`).
 - **Executive Slide Deck (`slides/`):** Chart-driven summary of revenue exposure, risk drivers, and the retention playbook.
 
 ## Repository Structure
